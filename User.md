@@ -1,0 +1,4 @@
+- name: 'string'
+-createdAt: 'Date'
+- email: 'string'
+-password: 'string'
