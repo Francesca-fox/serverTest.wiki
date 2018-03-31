@@ -1,4 +1,4 @@
 - name: 'string'
--createdAt: 'Date'
+- createdAt: 'Date'
 - email: 'string'
--password: 'string'
+- password: 'string'
